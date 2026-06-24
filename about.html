@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Walthamstow CC</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #d97706;
+            --light: #f8fafc;
+            --text: #334155;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        nav {
+            background-color: var(--primary);
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--secondary);
+        }
+        nav .logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+        nav .logo span { color: var(--secondary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 2rem; }
+        nav ul li a { color: #cbd5e1; text-decoration: none; font-weight: 500; }
+        
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), 
+                        url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 5rem 2rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 2.5rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--secondary);
+            padding-left: 0.5rem;
+        }
+        p { margin-bottom: 1.5rem; }
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            border-top: 4px solid var(--secondary);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">WALTHAMSTOW <span>CC</span></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="membership.html">Membership</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Our History & Heritage</h1>
+    </header>
+
+    <div class="container">
+        <h2>Established 1862</h2>
+        <p>Founded originally as Walthamstow Cricket Club, we have grown over more than a century and a half into a cornerstone of local East London sport.</p>
+        <h2>More Than Cricket</h2>
+        <p>Today, our fantastic grounds host thriving divisions not just for cricket, but for tennis and squash as well, bringing families and athletes under a single community umbrella.</p>
+        <p>We pride ourselves on offering competitive match infrastructures alongside relaxed friendly configurations, allowing players of all ages and skills to participate.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Walthamstow Cricket Club. Independent Pitch Concept.</p>
+    </footer>
+
+</body>
+</html>
